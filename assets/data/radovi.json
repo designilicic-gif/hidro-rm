@@ -1,0 +1,64 @@
+{
+  "kategorije": [
+    { "id": "presecanje", "naziv": "Presecanje zidova" },
+    { "id": "podzidjivanje", "naziv": "Podziđivanje" },
+    { "id": "vertikalna", "naziv": "Vertikalna hidroizolacija" },
+    { "id": "objekti", "naziv": "Crkveni objekti" }
+  ],
+  "radovi": [
+    {
+      "naslov": "Rez mašinom od 7 mm",
+      "mesto": "",
+      "kategorija": "presecanje",
+      "tip": "video",
+      "fajl": "",
+      "opis": "Jedna od najboljih varijanti našeg posla: rez mašinom od 7 mm u koji se postavlja Kondor V debljine 4 mm.",
+      "demo": true
+    },
+    {
+      "naslov": "Kondor naslonjen na pločice",
+      "mesto": "",
+      "kategorija": "presecanje",
+      "tip": "foto",
+      "fajl": "",
+      "opis": "Kondor naslonjen na pločice sa unutrašnje strane i početak podziđivanja.",
+      "demo": true
+    },
+    {
+      "naslov": "Vraćanje cigala i kajlovanje",
+      "mesto": "",
+      "kategorija": "podzidjivanje",
+      "tip": "foto",
+      "fajl": "",
+      "opis": "Vraćanje izvađenih cigala i, vrlo važno, kvalitetno kajlovanje.",
+      "demo": true
+    },
+    {
+      "naslov": "Ručno podziđivanje",
+      "mesto": "",
+      "kategorija": "podzidjivanje",
+      "tip": "foto",
+      "fajl": "",
+      "opis": "Zamena donjeg dela zida koji se krunio pri zemlji.",
+      "demo": true
+    },
+    {
+      "naslov": "Vertikalna hidroizolacija",
+      "mesto": "",
+      "kategorija": "vertikalna",
+      "tip": "foto",
+      "fajl": "",
+      "opis": "Lepljenje Kondora na zid, uz kaskadu gde je potrebno.",
+      "demo": true
+    },
+    {
+      "naslov": "Crkveni objekat",
+      "mesto": "",
+      "kategorija": "objekti",
+      "tip": "foto",
+      "fajl": "",
+      "opis": "Hidroizolacija crkvenog objekta.",
+      "demo": true
+    }
+  ]
+}
