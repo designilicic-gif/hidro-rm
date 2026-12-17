@@ -19,10 +19,6 @@
     {
       "id": "podovi",
       "naziv": "Podovi"
-    },
-    {
-      "id": "objekti",
-      "naziv": "Crkve"
     }
   ],
   "radovi": [
@@ -54,16 +50,6 @@
       "fajl": "assets/video/rez-zida-testerom-izbliza.mp4",
       "poster": "assets/img/radovi/rez-zida-testerom-izbliza-poster.webp",
       "opis": "Izbliza se vidi kako se zid zaseca i kako se pravi mesto za Kondor.",
-      "demo": false
-    },
-    {
-      "naslov": "Srpska pravoslavna crkva u Gospođincima",
-      "mesto": "Gospođinci",
-      "kategorija": "objekti",
-      "tip": "video",
-      "fajl": "assets/video/crkva-gospodjinci-hidroizolacija.mp4",
-      "poster": "assets/img/radovi/crkva-gospodjinci-hidroizolacija-poster.webp",
-      "opis": "Hidroizolacija zidova crkve, gde je posebno važno da se stari zidovi sačuvaju.",
       "demo": false
     },
     {
@@ -254,6 +240,16 @@
       "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-12.webp",
       "alt": "Dugačka kuća sa žutom fasadom posle hidroizolacije",
       "opis": "Duga ulična fasada zaštićena od kapilarne vlage.",
+      "demo": false
+    },
+    {
+      "naslov": "Crkveni dom u Gospođincima",
+      "mesto": "Gospođinci",
+      "kategorija": "spolja",
+      "tip": "video",
+      "fajl": "assets/video/crkveni-dom-gospodjinci.mp4",
+      "poster": "assets/img/radovi/crkveni-dom-gospodjinci-poster.webp",
+      "opis": "Hidroizolacija spoljnih zidova crkvenog doma.",
       "demo": false
     },
     {

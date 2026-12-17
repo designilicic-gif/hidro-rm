@@ -25,9 +25,9 @@ Budući domen: hidro-rm.com
 2. U `assets/data/radovi.json` u stavci upiši putanju u `"fajl"`, npr.
    `"fajl": "assets/img/radovi/rez-sivac.webp"`, a za snimak `"tip": "video"`.
 3. `"demo": true` promeni u `"demo": false` (tada nestaje roze etiketa).
-4. `"kategorija"` mora biti jedna od: `presecanje`, `spolja`, `iznutra`, `podzidjivanje`, `podovi`, `objekti`.
+4. `"kategorija"` mora biti jedna od: `presecanje`, `spolja`, `iznutra`, `podzidjivanje`, `podovi`.
 
-Link `radovi.html#objekti` otvara galeriju već filtriranu na tu kategoriju.
+Link `radovi.html#spolja` otvara galeriju već filtriranu na tu kategoriju.
 
 Napomena: JSON se ne učitava kad se fajl otvori duplim klikom (file://).
 Pregledaj preko Go Live (Live Server) u VS Code-u ili na hostingu.
