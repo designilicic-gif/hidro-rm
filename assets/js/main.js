@@ -52,9 +52,14 @@
       v.setAttribute("aria-label", r.naslov);
       medij.appendChild(v);
     } else if (r.fajl) {
+      var dugmeSlika = el("button", "rad-uvecaj");
+      dugmeSlika.type = "button";
+      dugmeSlika.setAttribute("aria-label", "Uvećaj sliku: " + r.naslov);
       var img = document.createElement("img");
-      img.src = r.fajl; img.alt = r.alt || r.naslov; img.loading = "lazy";
-      medij.appendChild(img);
+      img.src = r.fajl; img.alt = r.alt || r.naslov; img.loading = "lazy"; img.decoding = "async";
+      dugmeSlika.appendChild(img);
+      dugmeSlika.addEventListener("click", function () { uvecaj(r.fajl, r.alt || r.naslov, r.opis); });
+      medij.appendChild(dugmeSlika);
     } else {
       var p = el("div", "rad-prazno");
       var ik = el("span", "ikona", r.tip === "video" ? "▶" : "▢");
@@ -71,6 +76,22 @@
     if (r.demo) cap.appendChild(el("span", "demo-note", "čekamo fotografiju/snimak"));
     fig.appendChild(cap);
     return fig;
+  }
+
+  /* uvećana slika */
+  var prozor = null;
+  function uvecaj(src, alt, opis) {
+    if (!prozor) {
+      prozor = el("dialog", "uvecano");
+      prozor.innerHTML = '<button type="button" class="uvecano-zatvori" aria-label="Zatvori">×</button><img alt=""><p></p>';
+      prozor.querySelector(".uvecano-zatvori").addEventListener("click", function () { prozor.close(); });
+      prozor.addEventListener("click", function (e) { if (e.target === prozor) prozor.close(); });
+      document.body.appendChild(prozor);
+    }
+    var slika = prozor.querySelector("img");
+    slika.src = src; slika.alt = alt;
+    prozor.querySelector("p").textContent = opis || "";
+    if (prozor.showModal) prozor.showModal(); else window.open(src, "_blank");
   }
 
   function filtriraj(id) {
@@ -107,4 +128,16 @@
       mreza.appendChild(el("p", "greska",
         "Radovi nisu učitani. Ako sajt otvarate duplim klikom na fajl, otvorite ga preko Go Live (Live Server) ili sa hostinga."));
     });
+})();
+
+/* snimak na početnoj: pušta se sam samo ako korisnik nije isključio animacije */
+(function () {
+  var v = document.querySelector("[data-petlja]");
+  if (!v) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.controls = true; return; }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (u) {
+      u.forEach(function (x) { if (x.isIntersecting) { v.play().catch(function () { v.controls = true; }); } else { v.pause(); } });
+    }, { threshold: .3 }).observe(v);
+  } else { v.autoplay = true; v.play(); }
 })();

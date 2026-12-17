@@ -1,64 +1,330 @@
 {
   "kategorije": [
-    { "id": "presecanje", "naziv": "Presecanje zidova" },
-    { "id": "podzidjivanje", "naziv": "Podziđivanje" },
-    { "id": "vertikalna", "naziv": "Vertikalna hidroizolacija" },
-    { "id": "objekti", "naziv": "Crkveni objekti" }
+    {
+      "id": "presecanje",
+      "naziv": "Rez testerom"
+    },
+    {
+      "id": "spolja",
+      "naziv": "Spoljni zidovi"
+    },
+    {
+      "id": "iznutra",
+      "naziv": "Unutrašnji zidovi"
+    },
+    {
+      "id": "podzidjivanje",
+      "naziv": "Podziđivanje"
+    },
+    {
+      "id": "podovi",
+      "naziv": "Podovi"
+    },
+    {
+      "id": "objekti",
+      "naziv": "Crkve"
+    }
   ],
   "radovi": [
     {
-      "naslov": "Rez mašinom od 7 mm",
+      "naslov": "Rez zida testerom",
       "mesto": "",
       "kategorija": "presecanje",
       "tip": "video",
-      "fajl": "",
-      "opis": "Jedna od najboljih varijanti našeg posla: rez mašinom od 7 mm u koji se postavlja Kondor V debljine 4 mm.",
-      "demo": true
+      "fajl": "assets/video/rez-zida-testerom-7mm.mp4",
+      "poster": "assets/img/radovi/rez-zida-testerom-7mm-poster.webp",
+      "opis": "Mašina prolazi kroz zid celom dužinom i pravi rez od 7 mm u koji ide hidroizolaciona traka.",
+      "demo": false
     },
     {
-      "naslov": "Kondor naslonjen na pločice",
+      "naslov": "Sečenje zida u podnožju",
       "mesto": "",
       "kategorija": "presecanje",
       "tip": "foto",
-      "fajl": "",
-      "opis": "Kondor naslonjen na pločice sa unutrašnje strane i početak podziđivanja.",
-      "demo": true
+      "fajl": "assets/img/radovi/rez-zida-testerom.webp",
+      "alt": "Majstor seče zid testerom u podnožju kuće",
+      "opis": "Rez se pravi nisko, u podnožju zida, da bi vlaga ostala ispod trake.",
+      "demo": false
     },
     {
-      "naslov": "Vraćanje cigala i kajlovanje",
+      "naslov": "Rez testerom izbliza",
       "mesto": "",
-      "kategorija": "podzidjivanje",
-      "tip": "foto",
-      "fajl": "",
-      "opis": "Vraćanje izvađenih cigala i, vrlo važno, kvalitetno kajlovanje.",
-      "demo": true
+      "kategorija": "presecanje",
+      "tip": "video",
+      "fajl": "assets/video/rez-zida-testerom-izbliza.mp4",
+      "poster": "assets/img/radovi/rez-zida-testerom-izbliza-poster.webp",
+      "opis": "Izbliza se vidi kako se zid zaseca i kako se pravi mesto za Kondor.",
+      "demo": false
     },
     {
-      "naslov": "Ručno podziđivanje",
-      "mesto": "",
-      "kategorija": "podzidjivanje",
-      "tip": "foto",
-      "fajl": "",
-      "opis": "Zamena donjeg dela zida koji se krunio pri zemlji.",
-      "demo": true
-    },
-    {
-      "naslov": "Vertikalna hidroizolacija",
-      "mesto": "",
-      "kategorija": "vertikalna",
-      "tip": "foto",
-      "fajl": "",
-      "opis": "Lepljenje Kondora na zid, uz kaskadu gde je potrebno.",
-      "demo": true
-    },
-    {
-      "naslov": "Crkveni objekat",
-      "mesto": "",
+      "naslov": "Srpska pravoslavna crkva u Gospođincima",
+      "mesto": "Gospođinci",
       "kategorija": "objekti",
+      "tip": "video",
+      "fajl": "assets/video/crkva-gospodjinci-hidroizolacija.mp4",
+      "poster": "assets/img/radovi/crkva-gospodjinci-hidroizolacija-poster.webp",
+      "opis": "Hidroizolacija zidova crkve, gde je posebno važno da se stari zidovi sačuvaju.",
+      "demo": false
+    },
+    {
+      "naslov": "Vlaga u zidu pre radova",
+      "mesto": "",
+      "kategorija": "spolja",
       "tip": "foto",
-      "fajl": "",
-      "opis": "Hidroizolacija crkvenog objekta.",
-      "demo": true
+      "fajl": "assets/img/radovi/vlaga-u-zidu-pre-radova.webp",
+      "alt": "Kuća sa oštećenim malterom u donjem delu zida zbog vlage",
+      "opis": "Ovako izgleda kapilarna vlaga: malter u donjem delu zida se ljušti i otpada.",
+      "demo": false
+    },
+    {
+      "naslov": "Kondor u podnožju zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/kondor-u-podnozju-zida-15.webp",
+      "alt": "Crna hidroizolaciona traka u podnožju zida kuće",
+      "opis": "Traka Kondor postavljena u podnožju zida, pre vraćanja maltera.",
+      "demo": false
+    },
+    {
+      "naslov": "Podziđivanje stare kuće",
+      "mesto": "",
+      "kategorija": "podzidjivanje",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/podzidjivanje-stare-kuce-04.webp",
+      "alt": "Stara kuća sa novim redovima cigle u podnožju zida",
+      "opis": "Donji redovi cigle su zamenjeni novim, a zid je dobio hidroizolaciju.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija poda",
+      "mesto": "",
+      "kategorija": "podovi",
+      "tip": "video",
+      "fajl": "assets/video/hidroizolacija-poda.mp4",
+      "poster": "assets/img/radovi/hidroizolacija-poda-poster.webp",
+      "opis": "Hidroizolacija poda u prostoriji, od zida do zida.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija poda",
+      "mesto": "",
+      "kategorija": "podovi",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-poda.webp",
+      "alt": "Prostorija sa hidroizolacijom poda uz zidove",
+      "opis": "Pod pripremljen za hidroizolaciju, sa trakom koja se nastavlja uz zidove.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida sa pločicama na fasadi",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-kuce-07.webp",
+      "alt": "Fasada sa pločicama i otvorenim podnožjem zida tokom radova",
+      "opis": "Zid sa fasadnim pločicama presečen u podnožju.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija porodične kuće",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-01a.webp",
+      "alt": "Porodična kuća posle hidroizolacije zida",
+      "opis": "Porodična kuća posle presecanja zida i hidroizolacije.",
+      "demo": false
+    },
+    {
+      "naslov": "Ista kuća, drugi ugao",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-01b.webp",
+      "alt": "Porodična kuća sa uređenim podnožjem zida, drugi ugao",
+      "opis": "Podnožje zida duž cele fasade.",
+      "demo": false
+    },
+    {
+      "naslov": "Stara kuća sa ukrašenim zabatom",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-zabat-02.webp",
+      "alt": "Stara kuća sa ukrašenim zabatom tokom hidroizolacije",
+      "opis": "Kod starih kuća sa ukrasima na fasadi radimo pažljivo, da se fasada sačuva.",
+      "demo": false
+    },
+    {
+      "naslov": "Kondor u podnožju zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/kondor-u-podnozju-zida-09.webp",
+      "alt": "Podnožje zida kuće sa hidroizolacionom trakom",
+      "opis": "Hidroizolacija ugrađena u zid, vidljiva u podnožju.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-03.webp",
+      "alt": "Kuća sa žutom fasadom tokom hidroizolacije",
+      "opis": "Zid presečen u podnožju i zaštićen od vlage iz zemlje.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-08.webp",
+      "alt": "Kuća sa žutom fasadom, pogled sa druge strane",
+      "opis": "Ista kuća sa druge strane.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-05.webp",
+      "alt": "Kuća sa roze fasadom tokom radova u podnožju zida",
+      "opis": "Presecanje zida duž cele fasade.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-06.webp",
+      "alt": "Kuća sa kapijom i podnožjem zida posle presecanja",
+      "opis": "Podnožje zida posle presecanja.",
+      "demo": false
+    },
+    {
+      "naslov": "Kondor u podnožju zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/kondor-u-podnozju-zida-13.webp",
+      "alt": "Zid kuće sa hidroizolacionom trakom pored ulaza",
+      "opis": "Traka Kondor ispod maltera, uz ulaz u kuću.",
+      "demo": false
+    },
+    {
+      "naslov": "Kondor u podnožju zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/kondor-u-podnozju-zida-14.webp",
+      "alt": "Bočni zid kuće sa hidroizolacionom trakom u podnožju",
+      "opis": "Hidroizolacija uz bočni zid kuće.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-10.webp",
+      "alt": "Porodična kuća posle hidroizolacije",
+      "opis": "Porodična kuća posle radova.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-11.webp",
+      "alt": "Kuća tokom radova na podnožju ulične fasade",
+      "opis": "Presecanje zida duž ulične fasade.",
+      "demo": false
+    },
+    {
+      "naslov": "Hidroizolacija spoljnog zida",
+      "mesto": "",
+      "kategorija": "spolja",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/hidroizolacija-kuce-spolja-12.webp",
+      "alt": "Dugačka kuća sa žutom fasadom posle hidroizolacije",
+      "opis": "Duga ulična fasada zaštićena od kapilarne vlage.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "video",
+      "fajl": "assets/video/presecanje-zida-iznutra.mp4",
+      "poster": "assets/img/radovi/presecanje-zida-iznutra-poster.webp",
+      "opis": "Rez u podnožju unutrašnjeg zida, celom dužinom prostorije.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-iznutra-01.webp",
+      "alt": "Prostorija sa otvorenim podnožjem zida posle presecanja",
+      "opis": "Unutrašnji zid posle presecanja, pre vraćanja maltera.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-iznutra-04.webp",
+      "alt": "Stambena prostorija sa otvorenim podnožjem zidova",
+      "opis": "Radovi u stambenoj prostoriji, uz očuvan pod.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-iznutra-02.webp",
+      "alt": "Unutrašnji zid sa otvorenim podnožjem",
+      "opis": "Podnožje zida oslobođeno do cigle.",
+      "demo": false
+    },
+    {
+      "naslov": "Stari zid iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-iznutra-03.webp",
+      "alt": "Stari zid od cigle iznutra tokom radova",
+      "opis": "Kod starih zidova od cigle i ćerpiča posebno pazimo na stabilnost.",
+      "demo": false
+    },
+    {
+      "naslov": "Presecanje zida iznutra",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/presecanje-zida-iznutra-05.webp",
+      "alt": "Ugao prostorije tokom presecanja zida",
+      "opis": "Ugao prostorije tokom radova.",
+      "demo": false
+    },
+    {
+      "naslov": "Radovi u staroj kući",
+      "mesto": "",
+      "kategorija": "iznutra",
+      "tip": "foto",
+      "fajl": "assets/img/radovi/sanacija-stare-kuce-iznutra.webp",
+      "alt": "Unutrašnjost stare kuće tokom sanacije vlage",
+      "opis": "Sanacija vlage u staroj kući, iznutra.",
+      "demo": false
     }
   ]
 }
