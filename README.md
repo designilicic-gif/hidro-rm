@@ -33,8 +33,7 @@ Napomena: JSON se ne učitava kad se fajl otvori duplim klikom (file://).
 Pregledaj preko Go Live (Live Server) u VS Code-u ili na hostingu.
 
 ## Šta je još privremeno (roze etiketa `demo-note`)
-- Email `info@example.com` — treba pravi email
-- Radno vreme — nije dostavljeno
+- Email nije na sajtu (klijent za sada nema). Dostupnost: 24/7.
 - Logo — za sada tekstualni znak „HIDRO / RM" sa linijom reza
 
 ## Slike i snimci
